@@ -121,3 +121,27 @@ img{
     max-width: 150px;
     text-align: center;
 }
+.quote-container{
+  background-color: #e5e7eb; 
+  padding: 100px ;
+  display: flex;
+  justify-content: center;
+}
+.quote{
+    max-width: 800px;
+    width:80%;
+    display: flex;
+    flex-direction: column;
+    color:#1F2937;
+}
+.text{
+    font-size: 36px;
+    color:#1F2937;
+    font-style: italic;
+    margin-bottom: 0;
+}
+.name{
+    font-size: 20px;
+    text-align: right;
+    font-weight: bold;
+}
